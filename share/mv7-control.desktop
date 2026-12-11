@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=MV7 Control
+Comment=Adjust the Shure MV7 USB microphone
+Comment[da]=Juster Shure MV7 USB-mikrofonen
+Comment[es]=Ajusta el micrófono USB Shure MV7
+Comment[ar]=اضبط ميكروفون Shure MV7 عبر USB
+Exec=mv7-control
+Icon=mv7-control
+Terminal=false
+Categories=AudioVideo;Audio;
+StartupNotify=true

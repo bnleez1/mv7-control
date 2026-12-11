@@ -1,0 +1,3 @@
+# Grant active local sessions USB HID access to the original MV7 control interface.
+SUBSYSTEM=="hidraw", KERNELS=="0003:14ED:1012.*", ENV{.MV7_CONTROL}="1"
+SUBSYSTEM=="hidraw", ENV{.MV7_CONTROL}=="1", ATTRS{bInterfaceNumber}=="03", TAG+="uaccess"
